@@ -1,0 +1,662 @@
+{
+  "Afghanistan": {
+    "iso_code": "AFG",
+    "conflict_name": "Afghanistan: Taliban",
+    "side_a": "Taliban",
+    "side_b": "Government of Afghanistan, NRF"
+  },
+  "Algeria": {
+    "iso_code": "DZA",
+    "conflict_name": "Algeria: Government",
+    "side_a": "Government of Algeria",
+    "side_b": "GSPC, AQIM"
+  },
+  "Angola": {
+    "iso_code": "AGO",
+    "conflict_name": "Angola: Government",
+    "side_a": "Government of Angola",
+    "side_b": "UNITA remnants"
+  },
+  "Armenia": {
+    "iso_code": "ARM",
+    "conflict_name": "Armenia-Azerbaijan: Nagorno-Karabakh",
+    "side_a": "Government of Armenia",
+    "side_b": "Azerbaijan Armed Forces"
+  },
+  "Australia": {
+    "iso_code": "AUS",
+    "conflict_name": "Australia: Terrorism",
+    "side_a": "Government of Australia",
+    "side_b": "ISIL-affiliated"
+  },
+  "Austria": {
+    "iso_code": "AUT",
+    "conflict_name": "Austria: Internal",
+    "side_a": "Government of Austria",
+    "side_b": "extremist groups"
+  },
+  "Azerbaijan": {
+    "iso_code": "AZE",
+    "conflict_name": "Azerbaijan: Nagorno-Karabakh",
+    "side_a": "Government of Azerbaijan",
+    "side_b": "Armenian forces, NK militias"
+  },
+  "Bahrain": {
+    "iso_code": "BHR",
+    "conflict_name": "Bahrain: Uprising",
+    "side_a": "Government of Bahrain",
+    "side_b": "opposition groups"
+  },
+  "Bangladesh": {
+    "iso_code": "BGD",
+    "conflict_name": "Bangladesh: Political Violence",
+    "side_a": "Government of Bangladesh",
+    "side_b": "student protesters, opposition"
+  },
+  "Belgium": {
+    "iso_code": "BEL",
+    "conflict_name": "Belgium: Terrorism",
+    "side_a": "Government of Belgium",
+    "side_b": "jihadist cells"
+  },
+  "Benin": {
+    "iso_code": "BEN",
+    "conflict_name": "Benin: Jihadist Insurgency",
+    "side_a": "Government of Benin",
+    "side_b": "JNIM, GSIM"
+  },
+  "Bhutan": {
+    "iso_code": "BTN",
+    "conflict_name": "Bhutan: Border Insurgency",
+    "side_a": "Government of Bhutan",
+    "side_b": "ULFA, NDFB"
+  },
+  "Bolivia": {
+    "iso_code": "BOL",
+    "conflict_name": "Bolivia: Internal",
+    "side_a": "Government of Bolivia",
+    "side_b": "coca growers, militias"
+  },
+  "Brazil": {
+    "iso_code": "BRA",
+    "conflict_name": "Brazil: Criminal Violence",
+    "side_a": "Government of Brazil",
+    "side_b": "criminal militias, drug cartels"
+  },
+  "Burkina Faso": {
+    "iso_code": "BFA",
+    "conflict_name": "Burkina Faso: Jihadist Insurgency",
+    "side_a": "Government of Burkina Faso",
+    "side_b": "JNIM, GSIM, Ansarul Islam"
+  },
+  "Burundi": {
+    "iso_code": "BDI",
+    "conflict_name": "Burundi: Internal",
+    "side_a": "Government of Burundi",
+    "side_b": "RED-Tabara, armed groups"
+  },
+  "Cambodia (Kampuchea)": {
+    "iso_code": "KHM",
+    "conflict_name": "Cambodia: Border Conflict",
+    "side_a": "Government of Cambodia",
+    "side_b": "KR remnants, border militias"
+  },
+  "Cameroon": {
+    "iso_code": "CMR",
+    "conflict_name": "Cameroon: Ambazonia & BH",
+    "side_a": "Government of Cameroon",
+    "side_b": "Ambazonian separatists, Boko Haram"
+  },
+  "Canada": {
+    "iso_code": "CAN",
+    "conflict_name": "Canada: Internal",
+    "side_a": "Government of Canada",
+    "side_b": "indigenous armed groups"
+  },
+  "Central African Republic": {
+    "iso_code": "CAF",
+    "conflict_name": "CAR: Multi-faction",
+    "side_a": "Government of CAR",
+    "side_b": "Seleka, anti-Balaka, Wagner"
+  },
+  "Chad": {
+    "iso_code": "TCD",
+    "conflict_name": "Chad: Rebel Factions",
+    "side_a": "Government of Chad",
+    "side_b": "FACT, rebel coalitions"
+  },
+  "China": {
+    "iso_code": "CHN",
+    "conflict_name": "China: Xinjiang",
+    "side_a": "Government of China",
+    "side_b": "ETIM, separatists"
+  },
+  "Colombia": {
+    "iso_code": "COL",
+    "conflict_name": "Colombia: FARC & ELN",
+    "side_a": "Government of Colombia",
+    "side_b": "FARC-EP, ELN, BACRIM"
+  },
+  "Congo": {
+    "iso_code": "COG",
+    "conflict_name": "Congo: Internal",
+    "side_a": "Government of Congo",
+    "side_b": "Pool militias"
+  },
+  "DR Congo (Zaire)": {
+    "iso_code": "COD",
+    "conflict_name": "DRC: Multi-Armed Groups",
+    "side_a": "Government of DRC",
+    "side_b": "M23, ADF, FDLR, Ma\u00ef-Ma\u00ef"
+  },
+  "Djibouti": {
+    "iso_code": "DJI",
+    "conflict_name": "Djibouti: Internal",
+    "side_a": "Government of Djibouti",
+    "side_b": "FRUD"
+  },
+  "Ecuador": {
+    "iso_code": "ECU",
+    "conflict_name": "Ecuador: Criminal Violence",
+    "side_a": "Government of Ecuador",
+    "side_b": "Los Choneros, criminal gangs"
+  },
+  "Egypt": {
+    "iso_code": "EGY",
+    "conflict_name": "Egypt: Sinai Insurgency",
+    "side_a": "Government of Egypt",
+    "side_b": "ISIL-Sinai, Muslim Brotherhood"
+  },
+  "El Salvador": {
+    "iso_code": "SLV",
+    "conflict_name": "El Salvador: Gang Violence",
+    "side_a": "Government of El Salvador",
+    "side_b": "MS-13, Barrio 18"
+  },
+  "Eritrea": {
+    "iso_code": "ERI",
+    "conflict_name": "Eritrea: Internal",
+    "side_a": "Government of Eritrea",
+    "side_b": "ELF remnants"
+  },
+  "Ethiopia": {
+    "iso_code": "ETH",
+    "conflict_name": "Ethiopia: TPLF & OLA",
+    "side_a": "Government of Ethiopia",
+    "side_b": "TPLF, OLA, FANO"
+  },
+  "France": {
+    "iso_code": "FRA",
+    "conflict_name": "France: Terrorism",
+    "side_a": "Government of France",
+    "side_b": "jihadist cells"
+  },
+  "Gambia": {
+    "iso_code": "GMB",
+    "conflict_name": "Gambia: Internal",
+    "side_a": "Government of Gambia",
+    "side_b": "armed opposition"
+  },
+  "Georgia": {
+    "iso_code": "GEO",
+    "conflict_name": "Georgia: Separatist Conflicts",
+    "side_a": "Government of Georgia",
+    "side_b": "South Ossetia, Abkhazia militias"
+  },
+  "Germany": {
+    "iso_code": "DEU",
+    "conflict_name": "Germany: Extremism",
+    "side_a": "Government of Germany",
+    "side_b": "far-right, jihadist cells"
+  },
+  "Ghana": {
+    "iso_code": "GHA",
+    "conflict_name": "Ghana: Communal Violence",
+    "side_a": "Government of Ghana",
+    "side_b": "Fulani herdsmen, ethnic militias"
+  },
+  "Guatemala": {
+    "iso_code": "GTM",
+    "conflict_name": "Guatemala: Gang Violence",
+    "side_a": "Government of Guatemala",
+    "side_b": "MS-13, criminal groups"
+  },
+  "Guinea": {
+    "iso_code": "GIN",
+    "conflict_name": "Guinea: Internal",
+    "side_a": "Government of Guinea",
+    "side_b": "MFDC, ethnic militias"
+  },
+  "Guinea-Bissau": {
+    "iso_code": "GNB",
+    "conflict_name": "Guinea-Bissau: Military Coup",
+    "side_a": "Government of Guinea-Bissau",
+    "side_b": "military factions"
+  },
+  "Guyana": {
+    "iso_code": "GUY",
+    "conflict_name": "Guyana: Internal",
+    "side_a": "Government of Guyana",
+    "side_b": "criminal groups"
+  },
+  "Haiti": {
+    "iso_code": "HTI",
+    "conflict_name": "Haiti: Gang Violence",
+    "side_a": "Government of Haiti",
+    "side_b": "G9, Viv Ansanm gangs"
+  },
+  "Honduras": {
+    "iso_code": "HND",
+    "conflict_name": "Honduras: Gang Violence",
+    "side_a": "Government of Honduras",
+    "side_b": "MS-13, Barrio 18"
+  },
+  "India": {
+    "iso_code": "IND",
+    "conflict_name": "India: Multiple Insurgencies",
+    "side_a": "Government of India",
+    "side_b": "ULFA, CPI-Maoist, Manipur insurgents"
+  },
+  "Indonesia": {
+    "iso_code": "IDN",
+    "conflict_name": "Indonesia: Papua",
+    "side_a": "Government of Indonesia",
+    "side_b": "OPM, KKB West Papua"
+  },
+  "Iran": {
+    "iso_code": "IRN",
+    "conflict_name": "Iran: Insurgencies",
+    "side_a": "Government of Iran",
+    "side_b": "PJAK, Baloch insurgents"
+  },
+  "Iraq": {
+    "iso_code": "IRQ",
+    "conflict_name": "Iraq: ISIL Remnants",
+    "side_a": "Government of Iraq",
+    "side_b": "ISIL, PMF factions"
+  },
+  "Israel": {
+    "iso_code": "ISR",
+    "conflict_name": "Israel-Gaza: October 7 War",
+    "side_a": "IDF Israel",
+    "side_b": "Hamas, PIJ, Hezbollah"
+  },
+  "Ivory Coast": {
+    "iso_code": "CIV",
+    "conflict_name": "Ivory Coast: Northern Insurgency",
+    "side_a": "Government of Ivory Coast",
+    "side_b": "jihadist spillover"
+  },
+  "Jamaica": {
+    "iso_code": "JAM",
+    "conflict_name": "Jamaica: Gang Violence",
+    "side_a": "Government of Jamaica",
+    "side_b": "criminal gangs"
+  },
+  "Jordan": {
+    "iso_code": "JOR",
+    "conflict_name": "Jordan: Terrorism",
+    "side_a": "Government of Jordan",
+    "side_b": "ISIL cells"
+  },
+  "Kenya": {
+    "iso_code": "KEN",
+    "conflict_name": "Kenya: Al-Shabaab",
+    "side_a": "Government of Kenya",
+    "side_b": "Al-Shabaab"
+  },
+  "Kingdom of eSwatini (Swaziland)": {
+    "iso_code": "SWZ",
+    "conflict_name": "eSwatini: Political Violence",
+    "side_a": "Government of eSwatini",
+    "side_b": "pro-democracy groups"
+  },
+  "Kuwait": {
+    "iso_code": "KWT",
+    "conflict_name": "Kuwait: Terrorism",
+    "side_a": "Government of Kuwait",
+    "side_b": "ISIL cells"
+  },
+  "Kyrgyzstan": {
+    "iso_code": "KGZ",
+    "conflict_name": "Kyrgyzstan-Tajikistan: Border",
+    "side_a": "Government of Kyrgyzstan",
+    "side_b": "Tajikistan border forces"
+  },
+  "Laos": {
+    "iso_code": "LAO",
+    "conflict_name": "Laos: Hmong",
+    "side_a": "Government of Laos",
+    "side_b": "Hmong resistance"
+  },
+  "Lebanon": {
+    "iso_code": "LBN",
+    "conflict_name": "Lebanon: Multi-faction",
+    "side_a": "Government of Lebanon",
+    "side_b": "Hezbollah, ISIL, Palestinian factions"
+  },
+  "Liberia": {
+    "iso_code": "LBR",
+    "conflict_name": "Liberia: Internal",
+    "side_a": "Government of Liberia",
+    "side_b": "criminal groups"
+  },
+  "Libya": {
+    "iso_code": "LBY",
+    "conflict_name": "Libya: GNA vs LNA",
+    "side_a": "GNA Libya",
+    "side_b": "LNA Haftar forces, militias"
+  },
+  "Madagascar (Malagasy)": {
+    "iso_code": "MDG",
+    "conflict_name": "Madagascar: Dahalo",
+    "side_a": "Government of Madagascar",
+    "side_b": "dahalo cattle raiders"
+  },
+  "Malaysia": {
+    "iso_code": "MYS",
+    "conflict_name": "Malaysia: Southern Insurgency",
+    "side_a": "Government of Malaysia",
+    "side_b": "Abu Sayyaf, Sulu pirates"
+  },
+  "Mali": {
+    "iso_code": "MLI",
+    "conflict_name": "Mali: Jihadist Insurgency",
+    "side_a": "Government of Mali",
+    "side_b": "JNIM, GSIM, Wagner Group"
+  },
+  "Mauritania": {
+    "iso_code": "MRT",
+    "conflict_name": "Mauritania: AQIM",
+    "side_a": "Government of Mauritania",
+    "side_b": "AQIM"
+  },
+  "Mexico": {
+    "iso_code": "MEX",
+    "conflict_name": "Mexico: Cartel Violence",
+    "side_a": "Government of Mexico",
+    "side_b": "CJNG, Sinaloa Cartel, criminal groups"
+  },
+  "Morocco": {
+    "iso_code": "MAR",
+    "conflict_name": "Morocco: Western Sahara",
+    "side_a": "Government of Morocco",
+    "side_b": "Polisario Front"
+  },
+  "Mozambique": {
+    "iso_code": "MOZ",
+    "conflict_name": "Mozambique: Cabo Delgado",
+    "side_a": "Government of Mozambique",
+    "side_b": "Ansar al-Sunna, SADC forces"
+  },
+  "Myanmar (Burma)": {
+    "iso_code": "MMR",
+    "conflict_name": "Myanmar: Civil War",
+    "side_a": "Tatmadaw Myanmar",
+    "side_b": "PDF, KIA, ARSA, ethnic armed groups"
+  },
+  "Namibia": {
+    "iso_code": "NAM",
+    "conflict_name": "Namibia: Internal",
+    "side_a": "Government of Namibia",
+    "side_b": "Caprivi armed groups"
+  },
+  "Nepal": {
+    "iso_code": "NPL",
+    "conflict_name": "Nepal: Maoist Remnants",
+    "side_a": "Government of Nepal",
+    "side_b": "CPN-Maoist remnants"
+  },
+  "Netherlands": {
+    "iso_code": "NLD",
+    "conflict_name": "Netherlands: Terrorism",
+    "side_a": "Government of Netherlands",
+    "side_b": "jihadist cells"
+  },
+  "Niger": {
+    "iso_code": "NER",
+    "conflict_name": "Niger: Jihadist Insurgency",
+    "side_a": "Government of Niger",
+    "side_b": "JNIM, ISGS, Boko Haram"
+  },
+  "Nigeria": {
+    "iso_code": "NGA",
+    "conflict_name": "Nigeria: Boko Haram & ISWAP",
+    "side_a": "Government of Nigeria",
+    "side_b": "Boko Haram, ISWAP, herder militias"
+  },
+  "North Macedonia": {
+    "iso_code": "MKD",
+    "conflict_name": "North Macedonia: NLA",
+    "side_a": "Government of North Macedonia",
+    "side_b": "NLA Albanian insurgents"
+  },
+  "Pakistan": {
+    "iso_code": "PAK",
+    "conflict_name": "Pakistan: TTP & BLA",
+    "side_a": "Government of Pakistan",
+    "side_b": "TTP, BLA, LeJ"
+  },
+  "Panama": {
+    "iso_code": "PAN",
+    "conflict_name": "Panama: Border Violence",
+    "side_a": "Government of Panama",
+    "side_b": "FARC spillover"
+  },
+  "Papua New Guinea": {
+    "iso_code": "PNG",
+    "conflict_name": "PNG: Tribal & Bougainville",
+    "side_a": "Government of PNG",
+    "side_b": "tribal militias, Bougainville"
+  },
+  "Paraguay": {
+    "iso_code": "PRY",
+    "conflict_name": "Paraguay: EPP",
+    "side_a": "Government of Paraguay",
+    "side_b": "EPP, criminal groups"
+  },
+  "Peru": {
+    "iso_code": "PER",
+    "conflict_name": "Peru: Shining Path Remnants",
+    "side_a": "Government of Peru",
+    "side_b": "SL remnants, drug traffickers"
+  },
+  "Philippines": {
+    "iso_code": "PHL",
+    "conflict_name": "Philippines: NPA & Mindanao",
+    "side_a": "Government of Philippines",
+    "side_b": "NPA, Abu Sayyaf, BIFF"
+  },
+  "Poland": {
+    "iso_code": "POL",
+    "conflict_name": "Poland: Border Incidents",
+    "side_a": "Government of Poland",
+    "side_b": "border militia groups"
+  },
+  "Qatar": {
+    "iso_code": "QAT",
+    "conflict_name": "Qatar: Internal",
+    "side_a": "Government of Qatar",
+    "side_b": "internal security incidents"
+  },
+  "Russia (Soviet Union)": {
+    "iso_code": "RUS",
+    "conflict_name": "Russia: Ukraine War",
+    "side_a": "Government of Russia",
+    "side_b": "Ukraine Armed Forces, Wagner mutineers"
+  },
+  "Rwanda": {
+    "iso_code": "RWA",
+    "conflict_name": "Rwanda: FDLR",
+    "side_a": "Government of Rwanda",
+    "side_b": "FDLR, RUD-Urunana"
+  },
+  "Saudi Arabia": {
+    "iso_code": "SAU",
+    "conflict_name": "Saudi Arabia: Yemen Spillover",
+    "side_a": "Government of Saudi Arabia",
+    "side_b": "Houthi forces"
+  },
+  "Senegal": {
+    "iso_code": "SEN",
+    "conflict_name": "Senegal: Casamance",
+    "side_a": "Government of Senegal",
+    "side_b": "MFDC"
+  },
+  "Serbia (Yugoslavia)": {
+    "iso_code": "SRB",
+    "conflict_name": "Serbia: Southern Serbia",
+    "side_a": "Government of Serbia",
+    "side_b": "UCPMB"
+  },
+  "Sierra Leone": {
+    "iso_code": "SLE",
+    "conflict_name": "Sierra Leone: Internal",
+    "side_a": "Government of Sierra Leone",
+    "side_b": "armed groups"
+  },
+  "Somalia": {
+    "iso_code": "SOM",
+    "conflict_name": "Somalia: Al-Shabaab",
+    "side_a": "Government of Somalia",
+    "side_b": "Al-Shabaab, ISIL-Somalia"
+  },
+  "South Africa": {
+    "iso_code": "ZAF",
+    "conflict_name": "South Africa: Political Violence",
+    "side_a": "Government of South Africa",
+    "side_b": "criminal groups, Zulu militias"
+  },
+  "South Sudan": {
+    "iso_code": "SSD",
+    "conflict_name": "South Sudan: Civil War",
+    "side_a": "Government of South Sudan",
+    "side_b": "SPLM-IO, armed militias"
+  },
+  "Spain": {
+    "iso_code": "ESP",
+    "conflict_name": "Spain: ETA & Internal",
+    "side_a": "Government of Spain",
+    "side_b": "ETA remnants"
+  },
+  "Sri Lanka": {
+    "iso_code": "LKA",
+    "conflict_name": "Sri Lanka: Post-LTTE",
+    "side_a": "Government of Sri Lanka",
+    "side_b": "LTTE remnants"
+  },
+  "Sudan": {
+    "iso_code": "SDN",
+    "conflict_name": "Sudan: RSF & Civil War",
+    "side_a": "SAF Sudan",
+    "side_b": "RSF, SPLM-N, Darfur militias"
+  },
+  "Sweden": {
+    "iso_code": "SWE",
+    "conflict_name": "Sweden: Gang Violence",
+    "side_a": "Government of Sweden",
+    "side_b": "gang networks"
+  },
+  "Syria": {
+    "iso_code": "SYR",
+    "conflict_name": "Syria: Multi-Faction Civil War",
+    "side_a": "Government of Syria",
+    "side_b": "SDF, HTS, ISIL, rebel factions"
+  },
+  "Tajikistan": {
+    "iso_code": "TJK",
+    "conflict_name": "Tajikistan: Border & Islamists",
+    "side_a": "Government of Tajikistan",
+    "side_b": "Kyrgyzstan forces, Islamic Movement"
+  },
+  "Tanzania": {
+    "iso_code": "TZA",
+    "conflict_name": "Tanzania: ADF Spillover",
+    "side_a": "Government of Tanzania",
+    "side_b": "ADF spillover"
+  },
+  "Thailand": {
+    "iso_code": "THA",
+    "conflict_name": "Thailand: Southern Insurgency",
+    "side_a": "Government of Thailand",
+    "side_b": "PULO, BRN"
+  },
+  "Togo": {
+    "iso_code": "TGO",
+    "conflict_name": "Togo: Jihadist Spillover",
+    "side_a": "Government of Togo",
+    "side_b": "JNIM spillover"
+  },
+  "Tunisia": {
+    "iso_code": "TUN",
+    "conflict_name": "Tunisia: Jihadist Cells",
+    "side_a": "Government of Tunisia",
+    "side_b": "AQIM, Ansar al-Sharia"
+  },
+  "Turkey": {
+    "iso_code": "TUR",
+    "conflict_name": "Turkey: PKK Insurgency",
+    "side_a": "Government of Turkey",
+    "side_b": "PKK, TAK"
+  },
+  "Uganda": {
+    "iso_code": "UGA",
+    "conflict_name": "Uganda: ADF & LRA",
+    "side_a": "Government of Uganda",
+    "side_b": "ADF, LRA remnants"
+  },
+  "Ukraine": {
+    "iso_code": "UKR",
+    "conflict_name": "Ukraine: Russia Invasion",
+    "side_a": "Government of Ukraine",
+    "side_b": "Russia Armed Forces, DNR, LNR"
+  },
+  "United Arab Emirates": {
+    "iso_code": "ARE",
+    "conflict_name": "UAE: Houthi Strikes",
+    "side_a": "Government of UAE",
+    "side_b": "Houthi drone attacks"
+  },
+  "United Kingdom": {
+    "iso_code": "GBR",
+    "conflict_name": "UK: Dissident IRA",
+    "side_a": "Government of UK",
+    "side_b": "dissident IRA"
+  },
+  "United States of America": {
+    "iso_code": "USA",
+    "conflict_name": "USA: Domestic Extremism",
+    "side_a": "Government of USA",
+    "side_b": "domestic extremists"
+  },
+  "Uzbekistan": {
+    "iso_code": "UZB",
+    "conflict_name": "Uzbekistan: IMU",
+    "side_a": "Government of Uzbekistan",
+    "side_b": "IMU"
+  },
+  "Venezuela": {
+    "iso_code": "VEN",
+    "conflict_name": "Venezuela: Armed Groups",
+    "side_a": "Government of Venezuela",
+    "side_b": "FARC, ELN, criminal groups"
+  },
+  "Yemen (North Yemen)": {
+    "iso_code": "YEM",
+    "conflict_name": "Yemen: Houthi War",
+    "side_a": "Houthi forces",
+    "side_b": "Government of Yemen, Saudi coalition"
+  },
+  "Zambia": {
+    "iso_code": "ZMB",
+    "conflict_name": "Zambia: Political Violence",
+    "side_a": "Government of Zambia",
+    "side_b": "political violence groups"
+  },
+  "Zimbabwe (Rhodesia)": {
+    "iso_code": "ZWE",
+    "conflict_name": "Zimbabwe: Political Violence",
+    "side_a": "Government of Zimbabwe",
+    "side_b": "MDC activists"
+  }
+}

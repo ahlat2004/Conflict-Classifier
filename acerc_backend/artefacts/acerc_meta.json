@@ -1,0 +1,49 @@
+{
+  "features": [
+    "roll_events",
+    "roll_deaths",
+    "mom_delta",
+    "civilian_ratio",
+    "state_ratio",
+    "actor_diversity",
+    "roll_conflicts",
+    "event_volatility",
+    "month_num",
+    "year",
+    "tfidf_civilians",
+    "tfidf_government",
+    "tfidf_government government",
+    "tfidf_insurgents",
+    "tfidf_syria"
+  ],
+  "n_features": 15,
+  "tier_labels": [
+    "LOW",
+    "MEDIUM",
+    "HIGH",
+    "CRITICAL"
+  ],
+  "tier_map": {
+    "0": "LOW",
+    "1": "MEDIUM",
+    "2": "HIGH",
+    "3": "CRITICAL"
+  },
+  "tfidf_vocab": {
+    "government": 1,
+    "government government": 2,
+    "insurgents": 3,
+    "civilians": 0,
+    "syria": 4
+  },
+  "tfidf_names": [
+    "tfidf_civilians",
+    "tfidf_government",
+    "tfidf_government government",
+    "tfidf_insurgents",
+    "tfidf_syria"
+  ],
+  "year_split": 2020,
+  "year_start": 2000,
+  "model_f1": 0.9987
+}

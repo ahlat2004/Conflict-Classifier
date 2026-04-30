@@ -1,0 +1,16 @@
+,mean_abs_shap
+roll_events,2.250867
+roll_deaths,1.6931367
+year,0.03136585
+tfidf_insurgents,0.0230248
+roll_conflicts,0.0164135
+month_num,0.016117597
+civilian_ratio,0.016006367
+tfidf_government government,0.015235387
+mom_delta,0.013977583
+event_volatility,0.010466953
+tfidf_government,0.0033008165
+state_ratio,0.0024899635
+actor_diversity,0.0
+tfidf_civilians,0.0
+tfidf_syria,0.0

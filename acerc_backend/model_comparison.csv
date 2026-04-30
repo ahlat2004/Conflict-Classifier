@@ -1,0 +1,4 @@
+Model,Accuracy,Macro_F1,Macro_Prec,Macro_Recall
+Logistic Regression,0.8455,0.8427,0.8427,0.8427
+Random Forest,0.9984,0.9984,0.9984,0.9984
+XGBoost (tuned),0.9988,0.9987,0.9987,0.9987
